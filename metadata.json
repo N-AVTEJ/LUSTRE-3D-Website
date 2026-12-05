@@ -1,0 +1,6 @@
+{
+  "name": "LUSTRE — Detailing Atelier",
+  "description": "Automotive detailing atelier concept featuring scroll-choreographed 3D paint correction, 9H ceramic coating, stealth protection film, colour wraps, and inspection booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

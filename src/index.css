@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --lustre-bg: #090a0c;
+    --lustre-ivory: #f2eee6;
+    --lustre-muted: #98948c;
+    --lustre-subtle: #66635d;
+    --lustre-border: rgba(242, 238, 230, 0.12);
+    --font-display: 'Archivo', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--lustre-bg);
+    color: var(--lustre-ivory);
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--lustre-bg);
+    color: var(--lustre-ivory);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.studio-horizon-backdrop {
+  background:
+    radial-gradient(ellipse 85% 32% at 50% 51%, rgba(162, 165, 172, 0.28) 0%, rgba(92, 95, 102, 0.14) 38%, rgba(14, 15, 18, 0) 76%),
+    linear-gradient(
+      180deg,
+      #0a0b0d 0%,
+      #131518 26%,
+      #222429 44%,
+      #34373d 50%,
+      #141518 53%,
+      #08090b 72%,
+      #050607 100%
+    );
+}
+
+.outlined-marquee-text {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(242, 238, 230, 0.28);
+}
+
+@media (min-width: 768px) {
+  .outlined-marquee-text {
+    -webkit-text-stroke: 1.75px rgba(242, 238, 230, 0.3);
+  }
+}
+
+/* Custom thin dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(242, 238, 230, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 238, 230, 0.4);
+}
